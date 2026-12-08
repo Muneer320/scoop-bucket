@@ -1,13 +1,13 @@
 {
-    "version": "0.8.0",
+    "version": "0.9.0",
     "description": "Mechanical keyboard sounds with a native Windows tray menu.",
     "homepage": "https://klicky.muneer320.tech/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Muneer320/klicky/releases/download/v0.8.0/klicky-0.8.0-windows-x64.zip",
-            "hash": "5ede48cc305f28ddeb373ea1084a23995949b585b895cc6d28895edad49d6e55",
-            "extract_dir": "klicky-0.8.0-windows-x64"
+            "url": "https://github.com/Muneer320/klicky/releases/download/v0.9.0/klicky-0.9.0-windows-x64.zip",
+            "hash": "7d6aaec62d708e13ceea163ad124bb8fcc237a231d99304dd1bf149d4e5d5bcc",
+            "extract_dir": "klicky-0.9.0-windows-x64"
         }
     },
     "bin": "klicky.exe",
